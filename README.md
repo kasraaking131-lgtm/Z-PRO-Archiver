@@ -1,10 +1,13 @@
 <p align="center">
-  <img src="zpro-banner.png" width="100%" alt="Z-PRO Archiver">
+  <img src="assets/images/zpro-banner.png" width="100%" alt="Z-PRO Archiver — Powered by Z-PRO ENGINE 1.0">
 </p>
-# Z-PRO Archiver
 
-### Intelligent File Archiving System
-**Powered by Z-PRO ENGINE 1.0**
+<h1 align="center">Z-PRO Archiver</h1>
+
+<p align="center">
+  <strong>Intelligent File Archiving System</strong><br>
+  Powered by <strong>Z-PRO ENGINE 1.0</strong>
+</p>
 
 Welcome to the official repository of **Z-PRO Archiver**, an intelligent file archiving system designed to provide efficient compression, reliable data management, archive integrity, and recovery capabilities.
 
@@ -16,7 +19,7 @@ Our goal is to provide a powerful archiving solution with modern technologies wh
 
 ## About Z-PRO
 
-Z-PRO Archiver is the main desktop application of the Z-PRO project.
+Z-PRO Archiver is the desktop application of the Z-PRO project.
 
 It uses **Z-PRO ENGINE**, the dedicated processing engine responsible for archive creation, compression, extraction, integrity verification, and recovery operations.
 
@@ -26,6 +29,20 @@ The project introduces two dedicated file extensions:
 - **`.zrec`** — Z-PRO recovery file format.
 
 These formats are designed to work together to provide archive management and data recovery functionality.
+
+---
+
+## User Interface Preview
+
+<p align="center">
+  <img src="assets/images/zpro-main-window.png" width="94%" alt="Z-PRO Archiver Windows desktop interface">
+</p>
+
+<p align="center">
+  <em>Windows desktop interface preview. The screenshot shows the earlier GUI appearance; the Dark Neon visual refresh is being developed separately.</em>
+</p>
+
+---
 
 ## Core Technology
 
@@ -153,7 +170,8 @@ No open-source license is granted through this repository. Any permissions regar
 
 ---
 
-**Z-PRO Archiver**  
-*Intelligent Archiving. Reliable Data. Dedicated Technology.*
-
-**Powered by Z-PRO ENGINE 1.0.**
+<p align="center">
+  <strong>Z-PRO Archiver</strong><br>
+  <em>Intelligent Archiving. Reliable Data. Dedicated Technology.</em><br><br>
+  Powered by <strong>Z-PRO ENGINE 1.0</strong>
+</p>
