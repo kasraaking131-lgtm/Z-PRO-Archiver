@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="zpro-banner.png" width="100%" alt="Z-PRO Archiver">
+</p>
 # Z-PRO Archiver
 
 ### Intelligent File Archiving System
