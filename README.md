@@ -84,7 +84,6 @@ The application is designed to provide:
 - Integrity testing.
 - Recovery file management.
 - Windows File Explorer integration.
-- Dedicated archive and recovery file icons.
 - Context-menu operations.
 - Language selection and localization.
 
