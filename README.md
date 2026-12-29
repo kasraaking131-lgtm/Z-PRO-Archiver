@@ -1,5 +1,4 @@
-# Z-PRO-Archiver
-Official releases of Z-PRO Archiver for Windows and Linux.
+
 # Z-PRO Archiver
 
 ### Intelligent File Archiving System
